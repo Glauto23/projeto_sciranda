@@ -139,8 +139,20 @@
 			<Property Name="NI.DISK" Type="Bool">true</Property>
 		</Item>
 		<Item Name="Config File Operations" Type="Folder">
+			<Item Name="Configuration Screen.vi" Type="VI" URL="../Config_Files_Operation/Configuration Screen.vi"/>
 			<Item Name="Map Path.vi" Type="VI" URL="../Config_Files_Operation/Map Path.vi"/>
 			<Item Name="Load_Hardware_Config.vi" Type="VI" URL="../Config_Files_Operation/Load_Hardware_Config.vi"/>
+			<Item Name="Get Hardware INI File Path.vi" Type="VI" URL="../Config_Files_Operation/Get Hardware INI File Path.vi"/>
+			<Item Name="Write Motor Config to INI file.vi" Type="VI" URL="../Config_Files_Operation/Write Motor Config to INI file.vi"/>
+			<Item Name="Write  DAQNav Elevator Config to INI file.vi" Type="VI" URL="../Config_Files_Operation/Write  DAQNav Elevator Config to INI file.vi"/>
+			<Item Name="Motor Speed Feedback Configuration.vi" Type="VI" URL="../Config_Files_Operation/Motor Speed Feedback Configuration.vi"/>
+			<Item Name="Motor Torque Feedback Configuration.vi" Type="VI" URL="../Config_Files_Operation/Motor Torque Feedback Configuration.vi"/>
+			<Item Name="Elevator Feedback Configuration.vi" Type="VI" URL="../Config_Files_Operation/Elevator Feedback Configuration.vi"/>
+			<Item Name="Elevator Control Configuration.vi" Type="VI" URL="../Config_Files_Operation/Elevator Control Configuration.vi"/>
+			<Item Name="Choose Servo Communication Bus.vi" Type="VI" URL="../Config_Files_Operation/Choose Servo Communication Bus.vi"/>
+			<Item Name="Configure Modbus.vi" Type="VI" URL="../Config_Files_Operation/Configure Modbus.vi"/>
+			<Item Name="Choose Servodrive.vi" Type="VI" URL="../Config_Files_Operation/Choose Servodrive.vi"/>
+			<Item Name="Motor Command Configuration.vi" Type="VI" URL="../Config_Files_Operation/Motor Command Configuration.vi"/>
 		</Item>
 		<Item Name="Main UI.vi" Type="VI" URL="../Main UI.vi"/>
 		<Item Name="Device INI path.vi" Type="VI" URL="../subVIs/Devices/Device INI path.vi"/>
@@ -179,6 +191,8 @@
 		<Item Name="Command.ctl" Type="VI" URL="../Test Bench VIs/Command.ctl"/>
 		<Item Name="System_Telemetry.ctl" Type="VI" URL="../Test Bench VIs/System_Telemetry.ctl"/>
 		<Item Name="Consumer State.ctl" Type="VI" URL="../Test Bench VIs/Consumer State.ctl"/>
+		<Item Name="Write Motor Configuration to INI.vi" Type="VI" URL="../Config_Files_Operation/Write Motor Configuration to INI.vi"/>
+		<Item Name="Write INI Key values.vi" Type="VI" URL="../Config_Files_Operation/Write INI Key values.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="NI_AALBase.lvlib" Type="Library" URL="/&lt;vilib&gt;/Analysis/NI_AALBase.lvlib"/>
