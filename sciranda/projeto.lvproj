@@ -128,11 +128,17 @@
 			<Item Name="WEG_SCA06_Modbus.lvclass" Type="LVClass" URL="../WEG_SCA06_Modbus/WEG_SCA06_Modbus.lvclass"/>
 		</Item>
 		<Item Name="Test Bench VIs" Type="Folder">
+			<Item Name="Test Data Control.ctl" Type="VI" URL="../subVIs/Test/Test Data Control.ctl"/>
+			<Item Name="Producer Consumer Main.vi" Type="VI" URL="../Test Bench VIs/Producer Consumer Main.vi"/>
+			<Item Name="UI_Command.ctl" Type="VI" URL="../Test Bench VIs/UI_Command.ctl"/>
+			<Item Name="Command.ctl" Type="VI" URL="../Test Bench VIs/Command.ctl"/>
+			<Item Name="Consumer State.ctl" Type="VI" URL="../Test Bench VIs/Consumer State.ctl"/>
 			<Item Name="Analog Test Bench.vi" Type="VI" URL="../Test Bench VIs/Analog Test Bench.vi"/>
 			<Item Name="Motor Test Bench.vi" Type="VI" URL="../Test Bench VIs/Motor Test Bench.vi"/>
 			<Item Name="Elevator Test Bench.vi" Type="VI" URL="../Test Bench VIs/Elevator Test Bench.vi"/>
 			<Item Name="Motor and Elevator Testbench.vi" Type="VI" URL="../Test Bench VIs/Motor and Elevator Testbench.vi"/>
 			<Item Name="Modbus Master Test Bench.vi" Type="VI" URL="../Test Bench VIs/Modbus Master Test Bench.vi"/>
+			<Item Name="System_Telemetry.ctl" Type="VI" URL="../Test Bench VIs/System_Telemetry.ctl"/>
 			<Item Name="Modbus Slave Testbench.vi" Type="VI" URL="../Test Bench VIs/Modbus Slave Testbench.vi"/>
 		</Item>
 		<Item Name="Config Files" Type="Folder" URL="../Config Files">
@@ -153,6 +159,10 @@
 			<Item Name="Configure Modbus.vi" Type="VI" URL="../Config_Files_Operation/Configure Modbus.vi"/>
 			<Item Name="Choose Servodrive.vi" Type="VI" URL="../Config_Files_Operation/Choose Servodrive.vi"/>
 			<Item Name="Motor Command Configuration.vi" Type="VI" URL="../Config_Files_Operation/Motor Command Configuration.vi"/>
+			<Item Name="Write Motor Configuration to INI.vi" Type="VI" URL="../Config_Files_Operation/Write Motor Configuration to INI.vi"/>
+		</Item>
+		<Item Name="additional install" Type="Folder">
+			<Item Name="XNavi.exe" Type="Document" URL="../../../Driver/XNavi.exe"/>
 		</Item>
 		<Item Name="Main UI.vi" Type="VI" URL="../Main UI.vi"/>
 		<Item Name="Device INI path.vi" Type="VI" URL="../subVIs/Devices/Device INI path.vi"/>
@@ -185,13 +195,6 @@
 		<Item Name="Create Single AO.vi" Type="VI" URL="../Factory/Create Single AO.vi"/>
 		<Item Name="Load Motor Scale Parameter.vi" Type="VI" URL="../Factory/Load Motor Scale Parameter.vi"/>
 		<Item Name="Load Scale Parameter.vi" Type="VI" URL="../Factory/Load Scale Parameter.vi"/>
-		<Item Name="Test Data Control.ctl" Type="VI" URL="../subVIs/Test/Test Data Control.ctl"/>
-		<Item Name="Producer Consumer Main.vi" Type="VI" URL="../Test Bench VIs/Producer Consumer Main.vi"/>
-		<Item Name="UI_Command.ctl" Type="VI" URL="../Test Bench VIs/UI_Command.ctl"/>
-		<Item Name="Command.ctl" Type="VI" URL="../Test Bench VIs/Command.ctl"/>
-		<Item Name="System_Telemetry.ctl" Type="VI" URL="../Test Bench VIs/System_Telemetry.ctl"/>
-		<Item Name="Consumer State.ctl" Type="VI" URL="../Test Bench VIs/Consumer State.ctl"/>
-		<Item Name="Write Motor Configuration to INI.vi" Type="VI" URL="../Config_Files_Operation/Write Motor Configuration to INI.vi"/>
 		<Item Name="Write INI Key values.vi" Type="VI" URL="../Config_Files_Operation/Write INI Key values.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
@@ -522,7 +525,7 @@
 				<Property Name="Bld_localDestDir" Type="Path">/C/Users/lincoln.lucio/Documents/Lincoln/Documentos Pessoais/meus docs/Projetos pessoais/Projeto Sciranda/builds/Application</Property>
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{2549CA3F-5171-466C-AB42-1F20C8F9B5A8}</Property>
-				<Property Name="Bld_version.build" Type="Int">3</Property>
+				<Property Name="Bld_version.build" Type="Int">6</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Application.exe</Property>
 				<Property Name="Destination[0].path" Type="Path">/C/Users/lincoln.lucio/Documents/Lincoln/Documentos Pessoais/meus docs/Projetos pessoais/Projeto Sciranda/builds/Application/Application.exe</Property>
@@ -533,16 +536,48 @@
 				<Property Name="Destination[1].path" Type="Path">/C/Users/lincoln.lucio/Documents/Lincoln/Documentos Pessoais/meus docs/Projetos pessoais/Projeto Sciranda/builds/Application/data</Property>
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{915382F1-D290-4108-9D51-AA2B7E3471A0}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{D8EA85CD-B002-4A8B-80AC-D97398891462}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/Main UI.vi</Property>
 				<Property Name="Source[1].sourceInclusion" Type="Str">TopLevel</Property>
 				<Property Name="Source[1].type" Type="Str">VI</Property>
+				<Property Name="Source[10].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[10].itemID" Type="Ref">/My Computer/Config File Operations/Motor Speed Feedback Configuration.vi</Property>
+				<Property Name="Source[10].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[10].type" Type="Str">VI</Property>
 				<Property Name="Source[2].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[2].itemID" Type="Ref">/My Computer/Config Files/hardware_config.ini</Property>
 				<Property Name="Source[2].sourceInclusion" Type="Str">Include</Property>
-				<Property Name="SourceCount" Type="Int">3</Property>
+				<Property Name="Source[3].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[3].itemID" Type="Ref">/My Computer/Config File Operations/Motor Command Configuration.vi</Property>
+				<Property Name="Source[3].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[3].type" Type="Str">VI</Property>
+				<Property Name="Source[4].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[4].itemID" Type="Ref">/My Computer/Config File Operations/Choose Servodrive.vi</Property>
+				<Property Name="Source[4].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[4].type" Type="Str">VI</Property>
+				<Property Name="Source[5].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[5].itemID" Type="Ref">/My Computer/Config File Operations/Configure Modbus.vi</Property>
+				<Property Name="Source[5].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[5].type" Type="Str">VI</Property>
+				<Property Name="Source[6].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[6].itemID" Type="Ref">/My Computer/Config File Operations/Choose Servo Communication Bus.vi</Property>
+				<Property Name="Source[6].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[6].type" Type="Str">VI</Property>
+				<Property Name="Source[7].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[7].itemID" Type="Ref">/My Computer/Config File Operations/Elevator Control Configuration.vi</Property>
+				<Property Name="Source[7].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[7].type" Type="Str">VI</Property>
+				<Property Name="Source[8].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[8].itemID" Type="Ref">/My Computer/Config File Operations/Elevator Feedback Configuration.vi</Property>
+				<Property Name="Source[8].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[8].type" Type="Str">VI</Property>
+				<Property Name="Source[9].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[9].itemID" Type="Ref">/My Computer/Config File Operations/Motor Torque Feedback Configuration.vi</Property>
+				<Property Name="Source[9].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[9].type" Type="Str">VI</Property>
+				<Property Name="SourceCount" Type="Int">11</Property>
 				<Property Name="TgtF_fileDescription" Type="Str">My Application</Property>
 				<Property Name="TgtF_internalName" Type="Str">My Application</Property>
 				<Property Name="TgtF_productName" Type="Str">My Application</Property>
@@ -555,18 +590,22 @@
 				<Property Name="Destination[0].parent" Type="Str">{3912416A-D2E5-411B-AFEE-B63654D690C0}</Property>
 				<Property Name="Destination[0].tag" Type="Str">{8BDD1C11-B441-403B-87C8-4FA32ADA2F1F}</Property>
 				<Property Name="Destination[0].type" Type="Str">userFolder</Property>
-				<Property Name="DestinationCount" Type="Int">1</Property>
+				<Property Name="Destination[1].name" Type="Str">drivers</Property>
+				<Property Name="Destination[1].parent" Type="Str">{8BDD1C11-B441-403B-87C8-4FA32ADA2F1F}</Property>
+				<Property Name="Destination[1].tag" Type="Str">{11BD660B-A0B7-498B-B05F-CE79C87B1FD8}</Property>
+				<Property Name="Destination[1].type" Type="Str">userFolder</Property>
+				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="DistPart[0].flavorID" Type="Str">_full_</Property>
-				<Property Name="DistPart[0].productID" Type="Str">{F19060DD-AA3B-4C3D-8E47-5792E36DFF3A}</Property>
-				<Property Name="DistPart[0].productName" Type="Str">NI-488.2 Runtime 21.5</Property>
+				<Property Name="DistPart[0].productID" Type="Str">{60FBFD9D-5D4B-4326-AD0E-AAA07DA1AE6B}</Property>
+				<Property Name="DistPart[0].productName" Type="Str">NI-488.2 Runtime 26.5</Property>
 				<Property Name="DistPart[0].upgradeCode" Type="Str">{357F6618-C660-41A2-A185-5578CC876D1D}</Property>
 				<Property Name="DistPart[1].flavorID" Type="Str">_full_</Property>
-				<Property Name="DistPart[1].productID" Type="Str">{32AD5200-879B-4D23-9785-747C4B19067E}</Property>
-				<Property Name="DistPart[1].productName" Type="Str">NI-Serial Runtime 21.5</Property>
+				<Property Name="DistPart[1].productID" Type="Str">{4167F6DC-D7F9-4783-BC70-4BFBB74E1805}</Property>
+				<Property Name="DistPart[1].productName" Type="Str">NI-Serial Runtime 26.5</Property>
 				<Property Name="DistPart[1].upgradeCode" Type="Str">{01D82F43-B48D-46FF-8601-FC4FAAE20F41}</Property>
 				<Property Name="DistPart[2].flavorID" Type="Str">_deployment_</Property>
-				<Property Name="DistPart[2].productID" Type="Str">{82F262F3-B851-481F-9BBD-2E7CCCFD5742}</Property>
-				<Property Name="DistPart[2].productName" Type="Str">NI-VISA Runtime 23.3</Property>
+				<Property Name="DistPart[2].productID" Type="Str">{FCA0DB7D-C072-4CF1-B126-987FAD99B1AC}</Property>
+				<Property Name="DistPart[2].productName" Type="Str">NI-VISA Runtime 26.5</Property>
 				<Property Name="DistPart[2].upgradeCode" Type="Str">{8627993A-3F66-483C-A562-0D3BA3F267B1}</Property>
 				<Property Name="DistPart[3].flavorID" Type="Str">DefaultFull</Property>
 				<Property Name="DistPart[3].productID" Type="Str">{33E0A017-75A3-4772-B67C-69B0BCAEA32B}</Property>
@@ -609,16 +648,14 @@
 				<Property Name="DistPartCount" Type="Int">4</Property>
 				<Property Name="INST_author" Type="Str">J.Assy</Property>
 				<Property Name="INST_autoIncrement" Type="Bool">true</Property>
-				<Property Name="INST_buildLocation" Type="Path">../builds/Concreteira/My Installer</Property>
-				<Property Name="INST_buildLocation.type" Type="Str">relativeToCommon</Property>
+				<Property Name="INST_buildLocation" Type="Path">/C/Users/lincoln.lucio/Documents/Lincoln/Documentos Pessoais/meus docs/Projetos pessoais/Projeto Sciranda/builds/Installer</Property>
 				<Property Name="INST_buildSpecName" Type="Str">My Installer</Property>
 				<Property Name="INST_defaultDir" Type="Str">{8BDD1C11-B441-403B-87C8-4FA32ADA2F1F}</Property>
-				<Property Name="INST_installerName" Type="Str">install.exe</Property>
+				<Property Name="INST_installerName" Type="Str">installer.exe</Property>
 				<Property Name="INST_productName" Type="Str">Concreteira</Property>
-				<Property Name="INST_productVersion" Type="Str">1.0.1</Property>
+				<Property Name="INST_productVersion" Type="Str">1.0.2</Property>
 				<Property Name="InstSpecBitness" Type="Str">64-bit</Property>
 				<Property Name="InstSpecVersion" Type="Str">21018002</Property>
-				<Property Name="MSI_arpCompany" Type="Str">J.Assy</Property>
 				<Property Name="MSI_autoselectDrivers" Type="Bool">true</Property>
 				<Property Name="MSI_distID" Type="Str">{8854D752-7A7E-4CC9-A2F5-D3A67BF4BA76}</Property>
 				<Property Name="MSI_hideNonRuntimes" Type="Bool">true</Property>
@@ -640,7 +677,12 @@
 				<Property Name="Source[0].name" Type="Str">My Application</Property>
 				<Property Name="Source[0].tag" Type="Ref">/My Computer/Build Specifications/My Application</Property>
 				<Property Name="Source[0].type" Type="Str">EXE</Property>
-				<Property Name="SourceCount" Type="Int">1</Property>
+				<Property Name="Source[1].dest" Type="Str">{11BD660B-A0B7-498B-B05F-CE79C87B1FD8}</Property>
+				<Property Name="Source[1].name" Type="Str">XNavi.exe</Property>
+				<Property Name="Source[1].runEXE" Type="Bool">true</Property>
+				<Property Name="Source[1].tag" Type="Ref">/My Computer/additional install/XNavi.exe</Property>
+				<Property Name="Source[1].type" Type="Str">File</Property>
+				<Property Name="SourceCount" Type="Int">2</Property>
 			</Item>
 		</Item>
 	</Item>
