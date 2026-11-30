@@ -164,6 +164,12 @@
 		<Item Name="additional install" Type="Folder">
 			<Item Name="XNavi.exe" Type="Document" URL="../../../Driver/XNavi.exe"/>
 		</Item>
+		<Item Name="Job Sequencer" Type="Folder">
+			<Item Name="Job.lvclass" Type="LVClass" URL="../Job/Job.lvclass"/>
+			<Item Name="EP_Job.lvclass" Type="LVClass" URL="../EP_Job/EP_Job.lvclass"/>
+			<Item Name="Job_Step_Context.ctl" Type="VI" URL="../Job/Job_Step_Context.ctl"/>
+			<Item Name="Job_Step_Result.ctl" Type="VI" URL="../Job/Job_Step_Result.ctl"/>
+		</Item>
 		<Item Name="Main UI.vi" Type="VI" URL="../Main UI.vi"/>
 		<Item Name="Device INI path.vi" Type="VI" URL="../subVIs/Devices/Device INI path.vi"/>
 		<Item Name="Read Input and Output Config File.vi" Type="VI" URL="../subVIs/File Operations/Read Input and Output Config File.vi"/>
@@ -302,6 +308,7 @@
 				<Item Name="LVRowAndColumnTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVRowAndColumnTypeDef.ctl"/>
 				<Item Name="List Directory and LLBs.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/libraryn.llb/List Directory and LLBs.vi"/>
 				<Item Name="Recursive File List.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/libraryn.llb/Recursive File List.vi"/>
+				<Item Name="High Resolution Relative Seconds.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/High Resolution Relative Seconds.vi"/>
 			</Item>
 			<Item Name="user.lib" Type="Folder">
 				<Item Name="DN4_GetErrorPosition.vi" Type="VI" URL="/&lt;userlib&gt;/DAQNavi Polymorphic VI/component/DN4_GetErrorPosition.vi"/>
